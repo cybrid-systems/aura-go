@@ -211,7 +211,7 @@ def main() -> int:
     model = (
         os.environ.get("MINIMAX_MODEL", "").strip()
         or env.get("MINIMAX_MODEL", "").strip()
-        or "MiniMax-M3"
+        or "MiniMax-M4"
     )
     prompt = _prompt(side, color, rnd, note, prev)
     banned = ("set!", "vector-set!", "mod", "modulo", "floor", "quotient",
